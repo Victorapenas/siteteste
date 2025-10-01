@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trailer 3D</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    model-viewer {
+      width: 90%;
+      height: 80vh;
+      background: #222;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <model-viewer src="trailer.glb"
+                alt="Trailer 3D"
+                auto-rotate
+                camera-controls
+                ar
+                shadow-intensity="1"
+                exposure="1.2"
+                camera-orbit="0deg 75deg 10m"
+                min-camera-orbit="auto auto 1m"
+                max-camera-orbit="auto auto 100m"
+                field-of-view="45deg">
+  </model-viewer>
+
+  <p style="color:white; position:fixed; bottom:10px;">Certifique-se que <b>trailer.glb</b> está na mesma pasta do index.html</p>
+
+</body>
+</html>
